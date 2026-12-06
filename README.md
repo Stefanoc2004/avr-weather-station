@@ -1,4 +1,4 @@
-# AVR Weather Station 🌦️
+# AVR Weather Station
 
 **A weather-station project based on Arduino Uno / ATmega328P, developed with a low-level hardware-oriented approach.**
 
@@ -73,6 +73,4 @@ The original project is available in Wokwi using the link above. The `.ino` file
 
 The project was developed in the context of Computer Architecture, with particular relevance to AVR microcontrollers, memory-mapped I/O, timers, interrupts and interrupt-driven scheduling.
 
-## License
 
-No license is applied in this initial publication. Add a license only after confirming the copyright holder and the terms under which the source may be redistributed.
