@@ -4,7 +4,6 @@
 
 The project reads environmental temperature and relative humidity through a DHT22 sensor, measures the microcontroller's internal temperature, and displays the selected value on a four-digit seven-segment display. A push button changes the visualization mode.
 
-> This repository preserves the original implementation supplied for publication. The source file has intentionally not been refactored or silently modified.
 
 ## Project goals
 
